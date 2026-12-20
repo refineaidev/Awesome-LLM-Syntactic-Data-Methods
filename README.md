@@ -25,4 +25,5 @@
 | **Symbolic Knowledge Distillation: from General Language Models to Commonsense Models** | 2022 | NAACL | [paper](https://aclanthology.org/2022.naacl-main.341.pdf) | — |
 | **Generating Training Data with Language Models: Towards Zero-Shot Language Understanding** | 2022 | NeurIPS | [paper](https://arxiv.org/abs/2202.04538) | — |
 | **ZeroGen: Efficient Zero-shot Learning via Dataset Generation** | 2022 | EMNLP | [paper](https://arxiv.org/abs/2202.07922) | — |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | - | [remyndai.com](https://remyndai.com) | [remyndai.com](https://remyndai.com) |
 
